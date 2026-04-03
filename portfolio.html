@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Portfolio — Romain Delorme · Précision Structurelle</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "surface-dim": "#dadada",
+          "surface-container-lowest": "#ffffff",
+          "surface-container": "#eeeeee",
+          "surface-container-low": "#f3f3f3",
+          "surface-container-high": "#e8e8e8",
+          "surface-container-highest": "#e2e2e2",
+          "surface": "#f9f9f9",
+          "on-surface": "#1b1b1b",
+          "on-surface-variant": "#474747",
+          "primary": "#000000",
+          "on-primary": "#e2e2e2",
+          "primary-container": "#3b3b3b",
+          "on-primary-container": "#ffffff",
+          "secondary": "#5f5e5e",
+          "outline": "#777777",
+          "outline-variant": "#c6c6c6",
+          "inverse-surface": "#303030",
+        },
+        fontFamily: { "headline": ["Space Grotesk"], "body": ["Inter"], "label": ["Inter"] },
+        borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  .technical-label { letter-spacing: 0.05em; }
+  .project-card img { transition: transform 0.7s cubic-bezier(.22,1,.36,1); }
+  .project-card:hover img { transform: scale(1.05); }
+  select { background-image: none !important; }
+  @keyframes fadeInUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+  .anim { animation: fadeInUp 0.8s cubic-bezier(.22,1,.36,1) both; }
+  .d1{animation-delay:.05s}.d2{animation-delay:.15s}.d3{animation-delay:.25s}
+</style>
+</head>
+<body class="bg-surface font-body text-on-surface-variant selection:bg-primary selection:text-on-primary overflow-x-hidden">
+
+<!-- NAV -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-[20px]">
+  <div class="flex justify-between items-center w-full px-10 py-6">
+    <a href="index.html" class="font-headline text-2xl font-bold tracking-tighter text-black">RD</a>
+    <div class="flex gap-10 items-center">
+      <a href="index.html" class="font-headline uppercase tracking-widest text-xs text-gray-500 hover:text-black transition-colors duration-300">Accueil</a>
+      <a href="portfolio.html" class="font-headline uppercase tracking-widest text-xs text-black border-b border-black pb-[2px]">Portfolio</a>
+      <a href="methode.html" class="font-headline uppercase tracking-widest text-xs text-gray-500 hover:text-black transition-colors duration-300">Méthode</a>
+      <a href="contact.html" class="font-headline uppercase tracking-widest text-xs text-gray-500 hover:text-black transition-colors duration-300">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main class="pt-32">
+  <!-- HERO -->
+  <header class="px-10 mb-24">
+    <div class="flex flex-col md:flex-row items-end justify-between gap-8 border-l-2 border-primary pl-8">
+      <div>
+        <span class="anim d1 font-label technical-label uppercase text-[10px] text-outline mb-4 block">Portfolio d'Ingénierie &amp; Design</span>
+        <h1 class="anim d2 font-headline text-[clamp(3rem,8vw,7rem)] font-bold uppercase text-on-surface leading-[0.9]" style="letter-spacing:-0.02em">Précision<br>Structurelle</h1>
+      </div>
+      <p class="anim d3 max-w-md text-on-surface-variant text-sm leading-relaxed pb-2">
+        L'esthétique industrielle ne réside pas dans l'ornement, mais dans la clarté de l'assemblage. Chaque projet est une réponse mathématique à une contrainte spatiale, exécutée avec une tolérance millimétrique.
+      </p>
+    </div>
+  </header>
+
+  <!-- PROJECT GRID -->
+  <section class="px-10 space-y-16 pb-24">
+
+    <!-- P001: Escaliers — Full width card -->
+    <div class="project-card grid grid-cols-12 gap-6 bg-surface-container-low p-6">
+      <div class="col-span-12 md:col-span-8 overflow-hidden aspect-[16/9] relative">
+        <img alt="Escalier en acier minimaliste" class="w-full h-full object-cover" src="https://img.edilportale.com/product-thumbs/b_Siller-Treppen_PALO-ALTO_rnnf5H3yEu.jpeg">
+        <div class="absolute top-4 left-4 bg-primary text-on-primary px-3 py-1 font-label text-[9px] uppercase tracking-widest">Projet 001</div>
+      </div>
+      <div class="col-span-12 md:col-span-4 flex flex-col justify-between p-4">
+        <div>
+          <h2 class="font-headline text-3xl font-bold uppercase text-on-surface mb-4">Escaliers Autoportants</h2>
+          <div class="flex flex-wrap items-center gap-2 mb-4">
+            <span class="bg-surface-container-highest px-2 py-0.5 font-label text-[9px] uppercase">Acier S235JR</span>
+            <span class="bg-surface-container-highest px-2 py-0.5 font-label text-[9px] uppercase">Chêne Massif</span>
+          </div>
+          <p class="text-sm text-on-surface-variant leading-relaxed">
+            Conception d'un escalier à limon central évidé. La structure repose sur une platine de fixation invisible intégrée dans la dalle haute, minimisant l'impact visuel au sol.
+          </p>
+        </div>
+        <div class="pt-8 border-t border-outline-variant/20">
+          <span class="font-label text-[10px] text-outline uppercase block mb-2">Annotation Technique</span>
+          <p class="font-label text-[9px] text-outline leading-tight">Ancrage chimique M16 / Tolérance d'assemblage &lt; 0.5mm / Charge nominale 2.5kN/m²</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- P002 & P003: Two-col -->
+    <div class="grid grid-cols-12 gap-10">
+      <div class="col-span-12 md:col-span-6 space-y-6">
+        <div class="project-card bg-surface-container-lowest p-2">
+          <div class="aspect-square overflow-hidden bg-surface-container-high">
+            <img alt="Verrière industrielle" class="w-full h-full object-cover" src="https://www.artmeta.fr/wp-content/uploads/2024/04/Verriere-atelier-bureau-Sophie-Benzaquen-Paris-2.jpg">
+          </div>
+        </div>
+        <div class="pl-2">
+          <h3 class="font-headline text-xl font-bold uppercase text-on-surface">Verrières Acoustiques</h3>
+          <p class="text-sm text-on-surface-variant mt-2 mb-4">Système de cloisonnement modulaire à profilés fins (30mm). Intégration de joints EPDM haute performance pour une isolation phonique optimale.</p>
+          <a href="contact.html" class="bg-primary text-on-primary px-6 py-2 font-label text-[10px] uppercase tracking-widest hover:bg-primary-container transition-colors inline-block">Détails de pose</a>
+        </div>
+      </div>
+      <div class="col-span-12 md:col-span-6 space-y-6 md:mt-24">
+        <div class="project-card bg-surface-container-lowest p-2">
+          <div class="aspect-square overflow-hidden bg-surface-container-high">
+            <img alt="Portail métallique" class="w-full h-full object-cover" src="https://www.lesportaliers.com/data/medias/2627/style/max/portail-battant-plein-moderne.jpg">
+          </div>
+        </div>
+        <div class="pl-2">
+          <h3 class="font-headline text-xl font-bold uppercase text-on-surface">Portails Motorisés</h3>
+          <p class="text-sm text-on-surface-variant mt-2 mb-4">Structure périmétrale en tubes de 80×40. Remplissage par découpe laser sur tôle d'aluminium de 4mm. Charnières à pivot réglables.</p>
+          <div class="flex gap-4">
+            <div class="flex-1 border-b border-outline-variant/40 pb-2">
+              <span class="font-label text-[9px] uppercase text-outline block">Moteur</span>
+              <span class="text-xs font-bold text-on-surface">Brushless 24V</span>
+            </div>
+            <div class="flex-1 border-b border-outline-variant/40 pb-2">
+              <span class="font-label text-[9px] uppercase text-outline block">Cycle</span>
+              <span class="text-xs font-bold text-on-surface">80/Jour</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- P004: Garde-corps — Full dark immersive -->
+    <div class="relative bg-black text-white h-[600px] flex items-center overflow-hidden">
+      <div class="absolute inset-0">
+        <img alt="Garde-corps à câbles" class="w-full h-full object-cover opacity-60" src="https://www.rambarde.fr/images/photo/253134/realisation128448.jpg">
+      </div>
+      <div class="relative z-10 px-10 w-full grid grid-cols-12">
+        <div class="col-span-12 md:col-span-5 bg-black/80 backdrop-blur-sm p-10">
+          <span class="font-label technical-label uppercase text-[10px] text-gray-400 mb-4 block">Sécurité &amp; Rigueur</span>
+          <h2 class="font-headline text-5xl font-bold uppercase mb-6 leading-tight">Garde-corps<br>à Câbles</h2>
+          <p class="text-sm text-gray-300 leading-relaxed mb-8">
+            Système composé de montants plats 50×10 et d'un remplissage en câbles inox 316L. Chaque câble est serti à la main avec une tension régulée de 1.2kN pour garantir la conformité NF P01-012.
+          </p>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="border border-white/20 p-4">
+              <span class="block text-2xl font-headline font-bold">100%</span>
+              <span class="text-[9px] uppercase tracking-widest text-gray-400">Inox Marine</span>
+            </div>
+            <div class="border border-white/20 p-4">
+              <span class="block text-2xl font-headline font-bold">NF</span>
+              <span class="text-[9px] uppercase tracking-widest text-gray-400">Certification</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- SPECS TABLE -->
+  <section class="bg-surface-container-low py-24 px-10">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex justify-between items-baseline mb-12 border-b border-outline-variant/30 pb-4">
+        <h2 class="font-headline text-2xl font-bold uppercase text-on-surface">Spécifications Standard</h2>
+        <span class="font-label text-[10px] text-outline">Index Technique RD.2024</span>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+        <div class="space-y-3">
+          <h4 class="font-bold text-xs uppercase tracking-widest text-on-surface">Matériaux</h4>
+          <ul class="text-[11px] text-on-surface-variant space-y-1 uppercase font-label">
+            <li>Acier S235 / S355</li><li>Inox 304L / 316L</li><li>Aluminium 6060</li><li>Laiton CuZn39Pb3</li>
+          </ul>
+        </div>
+        <div class="space-y-3">
+          <h4 class="font-bold text-xs uppercase tracking-widest text-on-surface">Finitions</h4>
+          <ul class="text-[11px] text-on-surface-variant space-y-1 uppercase font-label">
+            <li>Thermolaquage RAL</li><li>Métallisation</li><li>Brossage Manuel</li><li>Patines Chimiques</li>
+          </ul>
+        </div>
+        <div class="space-y-3">
+          <h4 class="font-bold text-xs uppercase tracking-widest text-on-surface">Assemblages</h4>
+          <ul class="text-[11px] text-on-surface-variant space-y-1 uppercase font-label">
+            <li>Soudure TIG / MIG</li><li>Boulonnerie Noyée</li><li>Collage Structurel</li><li>Usinage CNC</li>
+          </ul>
+        </div>
+        <div class="space-y-3">
+          <h4 class="font-bold text-xs uppercase tracking-widest text-on-surface">Études</h4>
+          <ul class="text-[11px] text-on-surface-variant space-y-1 uppercase font-label">
+            <li>Calcul de Charge</li><li>Modélisation 3D</li><li>Plan d'Exécution</li><li>Note de Calcul</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="w-full py-12 px-10 bg-neutral-50 border-t border-outline-variant/20">
+  <div class="flex flex-col md:flex-row justify-between items-center w-full gap-8">
+    <div class="font-label text-[10px] tracking-[0.05em] uppercase text-gray-400">© 2024 Romain Delorme. Tous droits réservés.</div>
+    <div class="flex gap-8">
+      <a href="#" class="font-label text-[10px] tracking-[0.05em] uppercase text-gray-400 hover:text-black transition-colors">Instagram</a>
+      <a href="#" class="font-label text-[10px] tracking-[0.05em] uppercase text-gray-400 hover:text-black transition-colors">LinkedIn</a>
+      <a href="#" class="font-label text-[10px] tracking-[0.05em] uppercase text-gray-400 hover:text-black transition-colors">Mentions Légales</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

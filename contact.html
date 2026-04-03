@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Contact — Romain Delorme · Construisons Ensemble</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "surface-dim": "#dadada",
+          "surface-container-lowest": "#ffffff",
+          "surface-container": "#eeeeee",
+          "surface-container-low": "#f3f3f3",
+          "surface-container-high": "#e8e8e8",
+          "surface-container-highest": "#e2e2e2",
+          "surface": "#f9f9f9",
+          "on-surface": "#1b1b1b",
+          "on-surface-variant": "#474747",
+          "primary": "#000000",
+          "on-primary": "#e2e2e2",
+          "primary-container": "#3b3b3b",
+          "on-primary-container": "#ffffff",
+          "secondary": "#5f5e5e",
+          "outline": "#777777",
+          "outline-variant": "#c6c6c6",
+          "inverse-surface": "#303030",
+        },
+        fontFamily: { "headline": ["Space Grotesk"], "body": ["Inter"], "label": ["Inter"] },
+        borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  .technical-label { letter-spacing: 0.05em; }
+  select { background-image: none !important; }
+  input, textarea, select { outline: none !important; box-shadow: none !important; }
+  input:focus, textarea:focus, select:focus { border-color: #000 !important; }
+  .field-line { border-bottom: 1px solid rgba(198,198,198,0.3); transition: border-color 0.3s; }
+  .field-line:focus-within { border-color: #000; }
+  @keyframes fadeInUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+  .anim { animation: fadeInUp 0.8s cubic-bezier(.22,1,.36,1) both; }
+  .d1{animation-delay:.05s}.d2{animation-delay:.15s}.d3{animation-delay:.3s}.d4{animation-delay:.45s}
+</style>
+</head>
+<body class="bg-surface font-body text-on-surface-variant selection:bg-primary selection:text-on-primary overflow-x-hidden">
+
+<!-- NAV -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-[20px]">
+  <div class="flex justify-between items-center w-full px-10 py-6">
+    <a href="index.html" class="font-headline text-2xl font-bold tracking-tighter text-black">RD</a>
+    <div class="flex gap-10 items-center">
+      <a href="index.html" class="font-headline uppercase tracking-widest text-xs text-gray-500 hover:text-black transition-colors duration-300">Accueil</a>
+      <a href="portfolio.html" class="font-headline uppercase tracking-widest text-xs text-gray-500 hover:text-black transition-colors duration-300">Portfolio</a>
+      <a href="methode.html" class="font-headline uppercase tracking-widest text-xs text-gray-500 hover:text-black transition-colors duration-300">Méthode</a>
+      <a href="contact.html" class="font-headline uppercase tracking-widest text-xs text-black border-b border-black pb-[2px]">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main class="min-h-screen pt-40 pb-24 px-10">
+
+  <!-- HERO -->
+  <section class="max-w-7xl mx-auto mb-32">
+    <div class="flex flex-col md:flex-row gap-16 items-end">
+      <div class="flex-1">
+        <span class="anim d1 font-label text-[10px] uppercase tracking-[0.2em] text-outline mb-4 block">Processus Collaboratif</span>
+        <h1 class="anim d2 font-headline text-[clamp(4rem,9vw,8rem)] font-bold tracking-tighter text-primary leading-[0.88] uppercase">
+          Construisons<br>Ensemble</h1>
+      </div>
+      <div class="anim d3 hidden md:block w-32 border-l border-outline-variant/30 pl-6 pb-2">
+        <p class="font-label text-[10px] uppercase tracking-widest text-outline leading-relaxed">
+          04 / Contact<br>Coordonnées<br>Direction Artistique
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT GRID -->
+  <section class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-24">
+
+    <!-- LEFT: Info sidebar -->
+    <div class="md:col-span-4 flex flex-col justify-between py-2">
+      <div>
+        <h2 class="font-headline text-xl font-bold mb-10 tracking-tight text-primary uppercase">Information</h2>
+        <div class="space-y-12">
+          <div>
+            <p class="font-label text-[10px] uppercase tracking-widest text-outline mb-2">Email Direct</p>
+            <a href="mailto:studio@rd-industrial.com" class="font-headline text-lg hover:text-primary transition-colors border-b border-outline-variant/20 pb-1 text-on-surface">studio@rd-industrial.com</a>
+          </div>
+          <div>
+            <p class="font-label text-[10px] uppercase tracking-widest text-outline mb-2">Disponibilité</p>
+            <p class="font-body text-sm leading-relaxed text-on-surface-variant">Actuellement ouvert aux projets de design industriel et de conception structurelle pour le cycle 2024–2025.</p>
+          </div>
+          <div class="pt-8">
+            <div class="w-full h-[400px] bg-surface-container-low relative overflow-hidden">
+              <img alt="Studio de design industriel — Paris" class="w-full h-full object-cover" src="https://media.admagazine.fr/photos/679110f852b254a058287f2f/16:10/w_2240,c_limit/DSC08997.jpg">
+              <div class="absolute bottom-4 left-4">
+                <span class="font-label text-[10px] uppercase tracking-widest bg-primary text-on-primary px-3 py-1">Studio : Paris</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Form -->
+    <div class="md:col-span-8 bg-surface-container-low p-12 md:p-20">
+      <form class="space-y-16" onsubmit="handleSubmit(event)">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+          <div>
+            <label class="font-label text-[10px] uppercase tracking-widest text-outline mb-4 block">Nom complet</label>
+            <div class="field-line">
+              <input class="w-full bg-transparent border-none py-3 px-0 focus:ring-0 font-headline text-xl placeholder:text-surface-dim uppercase" placeholder="JEAN DUPONT" type="text">
+            </div>
+          </div>
+          <div>
+            <label class="font-label text-[10px] uppercase tracking-widest text-outline mb-4 block">Email</label>
+            <div class="field-line">
+              <input class="w-full bg-transparent border-none py-3 px-0 focus:ring-0 font-headline text-xl placeholder:text-surface-dim uppercase" placeholder="JEAN@EXEMPLE.FR" type="email">
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <label class="font-label text-[10px] uppercase tracking-widest text-outline mb-4 block">Type de projet</label>
+          <div class="field-line flex items-center">
+            <select class="w-full bg-transparent border-none py-3 px-0 focus:ring-0 font-headline text-xl appearance-none cursor-pointer uppercase">
+              <option>Design Produit</option>
+              <option>Prototypage Rapide</option>
+              <option>Mobilier Industriel</option>
+              <option>Structure Métallique</option>
+              <option>Autre</option>
+            </select>
+            <span class="material-symbols-outlined text-outline pointer-events-none">expand_more</span>
+          </div>
+        </div>
+
+        <div>
+          <label class="font-label text-[10px] uppercase tracking-widest text-outline mb-4 block">Message</label>
+          <div class="field-line">
+            <textarea class="w-full bg-transparent border-none py-3 px-0 focus:ring-0 font-headline text-xl placeholder:text-surface-dim uppercase resize-none" placeholder="DÉCRIVEZ VOTRE VISION ET LES OBJECTIFS DU PROJET..." rows="4"></textarea>
+          </div>
+        </div>
+
+        <div class="flex justify-end items-center gap-8 pt-8">
+          <span class="font-label text-[10px] uppercase tracking-widest text-outline max-w-[150px] text-right leading-relaxed">Toute demande sera traitée sous 48h ouvrées.</span>
+          <button class="bg-primary text-on-primary px-12 py-5 font-headline font-bold uppercase tracking-widest text-sm hover:bg-primary-container transition-colors duration-300 flex items-center gap-4" type="submit">
+            Envoyer le dossier
+            <span class="material-symbols-outlined text-lg">arrow_right_alt</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Success message (hidden) -->
+      <div id="success-msg" class="hidden mt-8 p-6 border border-outline-variant/30 bg-surface-container-lowest">
+        <span class="font-label text-[10px] uppercase tracking-widest text-outline block mb-2">Message envoyé</span>
+        <p class="font-headline text-xl font-bold text-on-surface uppercase">Dossier reçu — réponse sous 48h.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL ANNOTATION -->
+  <div class="max-w-7xl mx-auto mt-24 flex justify-between items-center opacity-30 select-none">
+    <span class="font-label text-[10px] tracking-[0.5em] uppercase">RD_STU_FR_2024_04</span>
+    <div class="h-[1px] flex-1 mx-10 bg-outline-variant/50"></div>
+    <span class="font-label text-[10px] tracking-[0.5em] uppercase">Blueprint_V1.0</span>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="w-full py-12 px-10 bg-neutral-50 border-t border-outline-variant/20">
+  <div class="flex flex-col md:flex-row justify-between items-center w-full gap-8">
+    <div class="font-label text-[10px] tracking-[0.05em] uppercase text-gray-400">© 2024 Romain Delorme. Tous droits réservés.</div>
+    <div class="flex gap-8">
+      <a href="#" class="font-label text-[10px] tracking-[0.05em] uppercase text-gray-400 hover:text-black transition-colors">Instagram</a>
+      <a href="#" class="font-label text-[10px] tracking-[0.05em] uppercase text-gray-400 hover:text-black transition-colors">LinkedIn</a>
+      <a href="#" class="font-label text-[10px] tracking-[0.05em] uppercase text-gray-400 hover:text-black transition-colors">Mentions Légales</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function handleSubmit(e) {
+    e.preventDefault();
+    document.querySelector('#success-msg').classList.remove('hidden');
+    e.target.reset();
+    e.target.classList.add('opacity-0', 'pointer-events-none');
+  }
+</script>
+</body>
+</html>

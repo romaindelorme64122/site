@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>RD — Romain Delorme · Design Industriel</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "surface-dim": "#dadada",
+          "surface-container-lowest": "#ffffff",
+          "surface-container": "#eeeeee",
+          "surface-container-low": "#f3f3f3",
+          "surface-container-high": "#e8e8e8",
+          "surface-container-highest": "#e2e2e2",
+          "surface": "#f9f9f9",
+          "on-surface": "#1b1b1b",
+          "on-surface-variant": "#474747",
+          "primary": "#000000",
+          "on-primary": "#e2e2e2",
+          "primary-container": "#3b3b3b",
+          "on-primary-container": "#ffffff",
+          "secondary": "#5f5e5e",
+          "outline": "#777777",
+          "outline-variant": "#c6c6c6",
+          "inverse-surface": "#303030",
+        },
+        fontFamily: {
+          "headline": ["Space Grotesk"],
+          "body": ["Inter"],
+          "label": ["Inter"]
+        },
+        borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  .text-pressed { letter-spacing: -0.02em; }
+  .technical-label { letter-spacing: 0.05em; }
+  .nav-active { border-bottom: 1px solid currentColor; padding-bottom: 2px; color: #000; }
+  
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  .anim-hero { animation: fadeInUp 0.9s cubic-bezier(.22,1,.36,1) both; }
+  .anim-delay-1 { animation-delay: 0.1s; }
+  .anim-delay-2 { animation-delay: 0.25s; }
+  .anim-delay-3 { animation-delay: 0.4s; }
+  .anim-delay-4 { animation-delay: 0.55s; }
+  
+  .counter-anim { transition: all 0.8s ease; }
+  
+  .project-card img { transition: transform 0.7s cubic-bezier(.22,1,.36,1); }
+  .project-card:hover img { transform: scale(1.05); }
+  
+  select { background-image: none !important; }
+</style>
+</head>
+<body class="bg-surface font-body text-on-surface-variant selection:bg-primary selection:text-on-primary overflow-x-hidden">
+
+<!-- NAV -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-[20px]">
+  <div class="flex justify-between items-center w-full px-10 py-6">
+    <a href="index.html" class="font-headline text-2xl font-bold tracking-tighter text-black">RD</a>
+    <div class="flex gap-10 items-center">
+      <a href="index.html" class="font-headline uppercase tracking-widest text-xs text-black nav-active">Accueil</a>
+      <a href="portfolio.html" class="font-headline uppercase tracking-widest text-xs text-gray-500 hover:text-black transition-colors duration-300">Portfolio</a>
+      <a href="methode.html" class="font-headline uppercase tracking-widest text-xs text-gray-500 hover:text-black transition-colors duration-300">Méthode</a>
+      <a href="contact.html" class="font-headline uppercase tracking-widest text-xs text-gray-500 hover:text-black transition-colors duration-300">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <!-- HERO -->
+  <section class="px-10 pt-44 pb-0">
+    <div class="max-w-7xl mx-auto">
+      <span class="anim-hero anim-delay-1 font-label technical-label uppercase text-[10px] text-outline mb-6 block opacity-0">Expertise Technique · Précision Industrielle</span>
+      <h1 class="anim-hero anim-delay-2 font-headline text-[clamp(3.5rem,9vw,8rem)] font-bold tracking-tighter text-on-surface leading-[0.88] uppercase mb-8 opacity-0">L'Ingénierie<br>au Service de<br>l'Architecture.</h1>
+      <div class="anim-hero anim-delay-3 flex flex-col md:flex-row gap-16 items-end opacity-0">
+        <p class="max-w-xs text-sm text-on-surface-variant leading-relaxed">
+          Dessinateur industriel spécialisé dans l'accompagnement des cabinets d'architecture. Nous transformons les visions complexes en spécifications techniques de haute précision.
+        </p>
+        <div class="hidden md:flex flex-col items-end text-right ml-auto pb-1">
+          <span class="font-label text-[9px] uppercase tracking-[0.3em] text-outline">Coordination &amp; Exécution</span>
+          <span class="font-label text-[9px] uppercase tracking-[0.2em] text-outline mt-1">48.844°N · 2.322°E</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="px-10 py-24 bg-surface-container-low mt-24">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-0 divide-y md:divide-y-0 md:divide-x divide-outline-variant/20">
+      <div class="py-10 md:py-0 md:px-16 first:pl-0">
+        <span class="font-headline text-6xl font-bold text-on-surface block">15+</span>
+        <span class="font-label text-[10px] uppercase tracking-widest text-outline mt-2 block">Années d'expertise</span>
+      </div>
+      <div class="py-10 md:py-0 md:px-16">
+        <span class="font-headline text-6xl font-bold text-on-surface block">120</span>
+        <span class="font-label text-[10px] uppercase tracking-widest text-outline mt-2 block">Projets livrés</span>
+      </div>
+      <div class="py-10 md:py-0 md:px-16">
+        <span class="font-headline text-6xl font-bold text-on-surface block">0.01mm</span>
+        <span class="font-label text-[10px] uppercase tracking-widest text-outline mt-2 block">Tolérance technique</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTED WORKS -->
+  <section class="px-10 py-24">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex justify-between items-baseline mb-16">
+        <div>
+          <span class="font-label text-[10px] uppercase tracking-widest text-outline block mb-2">Archive d'exécution</span>
+          <h2 class="font-headline text-2xl font-bold uppercase text-on-surface">Travaux Sélectionnés</h2>
+        </div>
+        <a href="portfolio.html" class="font-label text-[10px] uppercase tracking-widest text-outline hover:text-on-surface transition-colors flex items-center gap-2">
+          Voir tout le portfolio
+          <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+        </a>
+      </div>
+
+      <!-- Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Project 1: Large -->
+        <div class="project-card col-span-1 md:col-span-2 overflow-hidden relative group bg-surface-container-low">
+          <div class="aspect-[21/9] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1600&q=80" alt="Villa Littoral — Conception Façade" class="w-full h-full object-cover">
+          </div>
+          <div class="absolute top-4 left-4">
+            <span class="bg-primary text-on-primary font-label text-[9px] uppercase tracking-widest px-3 py-1">Structure Métallique</span>
+            <span class="ml-2 bg-primary text-on-primary font-label text-[9px] uppercase tracking-widest px-3 py-1">P001</span>
+          </div>
+          <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/60 to-transparent p-8">
+            <h3 class="font-headline text-2xl font-bold uppercase text-white">Villa Littoral — Conception Façade</h3>
+            <span class="font-label text-[9px] text-white/50 uppercase tracking-widest mt-1 block">TECH_SPEC_V2_PDF</span>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card overflow-hidden relative group bg-surface-container-low">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Module AX-04" class="w-full h-full object-cover">
+          </div>
+          <div class="absolute top-4 left-4">
+            <span class="bg-primary text-on-primary font-label text-[9px] uppercase tracking-widest px-3 py-1">Prototype Mobilier</span>
+          </div>
+          <div class="p-6 bg-surface-container-low">
+            <h3 class="font-headline text-xl font-bold uppercase text-on-surface">Module AX-04</h3>
+            <p class="text-[11px] text-on-surface-variant mt-1">Détails d'assemblage invisible pour mobilier urbain.</p>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card overflow-hidden relative group bg-surface-container-low">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80" alt="Hôtel Industriel — Charpente" class="w-full h-full object-cover">
+          </div>
+          <div class="absolute top-4 right-4">
+            <span class="bg-inverse-surface text-white font-label text-[9px] uppercase tracking-widest px-3 py-1 flex items-center gap-1">
+              <span class="material-symbols-outlined text-xs">videocam_off</span> Vue 3D disponible
+            </span>
+          </div>
+          <div class="p-6 bg-surface-container-low">
+            <h3 class="font-headline text-xl font-bold uppercase text-on-surface">Hôtel Industriel — Charpente</h3>
+            <p class="text-[11px] text-on-surface-variant mt-1">Développement des plans d'exécution pour structure BPE.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MANIFESTO / DARK SECTION -->
+  <section class="bg-black text-white px-10 py-32">
+    <div class="max-w-7xl mx-auto">
+      <span class="font-label text-[10px] uppercase tracking-widest text-white/40 block mb-10">Processus Opérationnel</span>
+      <h2 class="font-headline text-[clamp(2.5rem,6vw,5rem)] font-bold uppercase leading-[0.9] tracking-tighter mb-20 max-w-3xl">Dessiner pour construire, sans compromis sur la rigueur.</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-24 gap-y-16">
+        <div>
+          <span class="font-label text-[10px] uppercase tracking-widest text-white/40 block mb-3">01 / Analyse</span>
+          <p class="text-sm text-white/70 leading-relaxed">Étude approfondie des contraintes architecturales et des normes de sécurité en vigueur pour garantir la faisabilité du projet.</p>
+        </div>
+        <div>
+          <span class="font-label text-[10px] uppercase tracking-widest text-white/40 block mb-3">02 / Modélisation</span>
+          <p class="text-sm text-white/70 leading-relaxed">Développement de maquettes 3D paramétriques permettant d'anticiper les conflits structuraux avant la mise en production.</p>
+        </div>
+        <div>
+          <span class="font-label text-[10px] uppercase tracking-widest text-white/40 block mb-3">03 / Exécution</span>
+          <p class="text-sm text-white/70 leading-relaxed">Génération de dossiers techniques complets : plans de débit, nomenclatures et fichiers pour usinage CNC.</p>
+        </div>
+        <div>
+          <span class="font-label text-[10px] uppercase tracking-widest text-white/40 block mb-3">04 / Suivi</span>
+          <p class="text-sm text-white/70 leading-relaxed">Assistance technique durant la phase de fabrication et pose pour assurer la conformité absolue au dessin initial.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="px-10 py-32">
+    <div class="max-w-7xl mx-auto text-center">
+      <h2 class="font-headline text-[clamp(2.5rem,7vw,6rem)] font-bold uppercase tracking-tighter text-on-surface leading-[0.9] mb-16">Prêt à concrétiser<br>votre projet ?</h2>
+      <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+        <a href="contact.html" class="bg-primary text-on-primary px-12 py-5 font-headline font-bold uppercase tracking-widest text-sm hover:bg-primary-container transition-colors duration-300 flex items-center gap-4">
+          Démarrer une collaboration
+          <span class="material-symbols-outlined text-lg">arrow_right_alt</span>
+        </a>
+        <a href="contact.html" class="font-headline text-sm uppercase tracking-widest text-outline border-b border-outline-variant/40 pb-1 hover:text-on-surface transition-colors">Demander un devis</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="w-full py-12 px-10 bg-neutral-50 border-t border-outline-variant/20">
+  <div class="flex flex-col md:flex-row justify-between items-center w-full gap-8">
+    <div class="font-label text-[10px] tracking-[0.05em] uppercase text-gray-400">© 2024 Romain Delorme. Tous droits réservés.</div>
+    <div class="flex gap-8">
+      <a href="#" class="font-label text-[10px] tracking-[0.05em] uppercase text-gray-400 hover:text-black transition-colors">Instagram</a>
+      <a href="#" class="font-label text-[10px] tracking-[0.05em] uppercase text-gray-400 hover:text-black transition-colors">LinkedIn</a>
+      <a href="#" class="font-label text-[10px] tracking-[0.05em] uppercase text-gray-400 hover:text-black transition-colors">Mentions Légales</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Trigger animations on load
+  document.querySelectorAll('.anim-hero').forEach(el => {
+    el.style.opacity = '0';
+    setTimeout(() => { el.style.animation = el.style.animation; }, 10);
+  });
+</script>
+</body>
+</html>
